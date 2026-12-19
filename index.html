@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>شهادة تقدير ورسالة شكر | د.مي فتحي  </title>
+    <title>شهادة تقدير ورسالة شكر | د. مي فتحي</title>
     
     <!-- الخطوط العربية -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -43,10 +43,9 @@
         }
     </script>
 
-    <!-- مكتبات المؤثرات وتصوير الشهادة -->
+    <!-- مكتبات المؤثرات الصوتية والاحتفال -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 
     <style>
         body {
@@ -79,31 +78,6 @@
         .champagne-seal {
             background: radial-gradient(circle at 35% 30%, #FDF8EE, #D4B26A 58%, #8F6E2B 100%);
             box-shadow: 0 10px 25px rgba(143, 110, 43, 0.42), inset 0 2px 4px rgba(255, 255, 255, 0.75);
-        }
-
-        [contenteditable="true"]:hover {
-            outline: 1px dashed rgba(184, 145, 67, 0.8);
-            background-color: rgba(212, 178, 106, 0.08);
-            border-radius: 4px;
-        }
-        [contenteditable="true"]:focus {
-            outline: 2px solid #B89143;
-            background-color: rgba(212, 178, 106, 0.14);
-            border-radius: 4px;
-        }
-
-        .capturing-image [contenteditable="true"] {
-            outline: none !important;
-            background-color: transparent !important;
-        }
-
-        .capturing-image #certificate-card,
-        .capturing-image #certificate-card * {
-            letter-spacing: 0px !important;
-            text-shadow: none !important;
-            filter: none !important;
-            animation: none !important;
-            transition: none !important;
         }
 
         @keyframes gentleDrift {
@@ -162,7 +136,7 @@
     <!-- ==================== 2. المحتوى الرئيسي ==================== -->
     <main id="main-content" class="flex-1 max-w-5xl w-full mx-auto px-3 sm:px-6 py-6 sm:py-10 space-y-8 sm:space-y-12 transition-opacity duration-700">
         
-        <!-- بطاقة شهادة التقدير الرسمية (إطار مقوّس وتنسيق عمودي أنيق) -->
+        <!-- بطاقة شهادة التقدير الرسمية -->
         <section id="certificate-card" class="certificate-ivory rounded-3xl p-3 sm:p-6 md:p-8 mx-auto w-full">
             <div class="champagne-arch-frame p-5 sm:p-8 md:p-12 relative overflow-hidden">
                 
@@ -180,12 +154,9 @@
                             <path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"/>
                         </svg>
                     </div>
-                    <h2 id="field-institute" contenteditable="true" onblur="syncField('institute', this.innerText)" class="text-burgundy-900 font-bold text-base sm:text-xl md:text-2xl">
+                    <h2 id="field-institute" class="text-burgundy-900 font-bold text-base sm:text-xl md:text-2xl">
                         المعهد العالي للحاسبات ونظم المعلومات الإدارية
                     </h2>
-                    <!-- <p id="field-department" contenteditable="true" onblur="syncField('department', this.innerText)" class="text-champagne-600 font-semibold text-xs sm:text-sm md:text-base mt-1">
-                        قسم العلوم الاقتصادية والإدارية • دفعة طلاب العلم والتقدير
-                    </p> -->
                 </div>
 
                 <!-- عنوان الشهادة -->
@@ -200,24 +171,23 @@
                     </div>
                 </div>
 
-                <!-- نص الإهداء واسم الدكتورة الثابت -->
+                <!-- نص الإهداء واسم الدكتورة -->
                 <div class="text-center space-y-4 sm:space-y-5 my-6 sm:my-8 relative z-10 max-w-3xl mx-auto">
                     <p class="font-amiri text-lg sm:text-2xl text-slate-700">
                         يتشرف طلاب المعهد بتقديم أسمى آيات الشكر والعرفان إلى سيادة
                     </p>
 
-                    <!-- اسم الدكتورة ثابت بدون تعديل (يمكنك تغييره من المتغير FIXED_DOCTOR_NAME في الكود) -->
                     <div class="py-2 px-6 inline-block border-b-2 border-champagne-500/80">
                         <h3 id="field-doctor" class="font-amiri font-bold text-2xl sm:text-4xl md:text-5xl text-burgundy-900 select-none">
-                            الأستاذة الدكتورة / مي فتحي 
+                            الأستاذة الدكتورة / مي فتحي
                         </h3>
                     </div>
 
-                    <p id="field-subject" contenteditable="true" onblur="syncField('subject', this.innerText)" class="text-burgundy-700 font-bold text-sm sm:text-lg">
+                    <p id="field-subject" class="text-burgundy-700 font-bold text-sm sm:text-lg">
                         أستاذة مادة مبادئ الاقتصاد
                     </p>
 
-                    <p id="field-body" contenteditable="true" onblur="syncField('body', this.innerText)" class="font-amiri text-lg sm:text-2xl text-slate-800 leading-loose sm:leading-loose pt-2">
+                    <p id="field-body" class="font-amiri text-lg sm:text-2xl text-slate-800 leading-loose sm:leading-loose pt-2">
                         تقديراً لجهودكم العلمية المخلصة، وعطائكم الأكاديمي الرفيع في تدريس مادة مبادئ الاقتصاد، وما لمسناه منكم من رحابة صدر، وحرصٍ دائم على غرس الفكر الاقتصادي الواعي وتنمية مهارات التحليل لدى طلابكم، سائلين المولى عز وجل أن يديم عليكم موفور الصحة والعافية ومزيداً من التقدم والرفعة.
                     </p>
                 </div>
@@ -237,18 +207,15 @@
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 items-center max-w-2xl mx-auto">
                         <div class="space-y-1">
                             <p class="text-xs text-slate-500 font-semibold">تاريخ الإصدار</p>
-                            <p id="field-date" contenteditable="true" onblur="syncField('date', this.innerText)" class="font-amiri font-bold text-base sm:text-lg text-burgundy-900">
-                           العام الجامعي 2026 / 2027 م
+                            <p id="field-date" class="font-amiri font-bold text-base sm:text-lg text-burgundy-900">
+                                العام الجامعي 2026 / 2027 م
                             </p>
-                            <!-- <p id="field-serial" class="text-xs font-sans text-champagne-600">
-                                CERT-2026-ECO-01
-                            </p> -->
                         </div>
 
                         <div class="space-y-1">
                             <p class="text-xs text-slate-500 font-semibold">مُقدَّمة بكل فخر واعتزاز من</p>
-                            <p id="field-sender" contenteditable="true" onblur="syncField('sender', this.innerText)" class="font-ruqaa text-xl sm:text-2xl text-burgundy-900">
-                               م/أحمد هشام عمر <br> م / عبدالله ناصر محمد
+                            <p id="field-sender" class="font-ruqaa text-xl sm:text-2xl text-burgundy-900 leading-relaxed">
+                                م / أحمد هشام عمر<br>م / عبدالله ناصر محمد
                             </p>
                             <div class="w-32 h-[1.5px] bg-champagne-500/70 mx-auto"></div>
                         </div>
@@ -267,7 +234,7 @@
                     كلمة شكر من القلب إلى أستاذتنا القديرة
                 </h3>
                 <div class="w-24 h-1 bg-gradient-to-r from-transparent via-champagne-400 to-transparent mx-auto"></div>
-                <p id="field-letter" contenteditable="true" onblur="syncField('letter', this.innerText)" class="font-amiri text-lg sm:text-2xl text-champagne-100/95 leading-loose">
+                <p id="field-letter" class="font-amiri text-lg sm:text-2xl text-champagne-100/95 leading-loose">
                     أستاذتنا الفاضلة، لم تكن محاضراتكم في مادة مبادئ الاقتصاد مجرد مفاهيم ونظريات، بل كانت نافذةً لفهم حركة الحياة والموارد والقرارات الذكية. تعلمنا منكم كيف ننظر إلى المشكلات برؤية متوازنة وحسٍّ تحليلي دقيق، وكيف يكون العطاء العلمي أثره باقياً في كل خطوة. جزاكم الله عنا خير الجزاء، وبارك في علمكم وعمركم.
                 </p>
             </div>
@@ -292,7 +259,7 @@
 
         <!-- ==================== 3. زر حفظ الشهادة في أسفل الصفحة ==================== -->
         <div class="pt-2 pb-4 flex justify-center">
-            <button onclick="downloadCertificateImage()" class="bg-gradient-to-r from-champagne-500 to-champagne-400 hover:from-champagne-400 hover:to-champagne-300 text-burgundy-950 rounded-2xl px-7 py-3.5 text-sm sm:text-base font-bold transition flex items-center gap-2 shadow-xl active:scale-95">
+            <button onclick="downloadCertificateImage()" class="bg-gradient-to-r from-champagne-500 to-champagne-400 hover:from-champagne-400 hover:to-champagne-300 text-burgundy-950 rounded-2xl px-7 py-3.5 text-sm sm:text-base font-bold transition flex items-center gap-2 shadow-xl active:scale-95 cursor-pointer">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
                 <span>حفظ الشهادة صورة</span>
             </button>
@@ -308,22 +275,6 @@
     </div>
 
     <script>
-        // // اكتب اسم دكتورة مادة مبادئ الاقتصاد هنا ليكون ثابتاً في الشهادة
-        // const FIXED_DOCTOR_NAME = 'الأستاذة الدكتورة / أستاذة مادة مبادئ الاقتصاد';
-
-        // const defaultCertificate = {
-        //     id: 'cert-eco-1',
-        //     serial: 'CERT-2026-ECO-01',
-        //     institute: 'المعهد العالي للحاسبات ونظم المعلومات الإدارية',
-        //     department: 'قسم العلوم الاقتصادية والإدارية • دفعة طلاب العلم والتقدير',
-        //     doctor: FIXED_DOCTOR_NAME,
-        //     subject: 'أستاذة مادة مبادئ الاقتصاد',
-        //     body: 'تقديراً لجهودكم العلمية المخلصة، وعطائكم الأكاديمي الرفيع في تدريس مادة مبادئ الاقتصاد، وما لمسناه منكم من رحابة صدر، وحرصٍ دائم على غرس الفكر الاقتصادي الواعي وتنمية مهارات التحليل لدى طلابكم، سائلين المولى عز وجل أن يديم عليكم موفور الصحة والعافية ومزيداً من التقدم والرفعة.',
-        //     date: 'العام الجامعي ٢٠٢٥ / ٢٠٢٦ م',
-        //     sender: 'طلابكم المخلصون',
-        //     letter: 'أستاذتنا الفاضلة، لم تكن محاضراتكم في مادة مبادئ الاقتصاد مجرد مفاهيم ونظريات، بل كانت نافذةً لفهم حركة الحياة والموارد والقرارات الذكية. تعلمنا منكم كيف ننظر إلى المشكلات برؤية متوازنة وحسٍّ تحليلي دقيق، وكيف يكون العطاء العلمي أثره باقياً في كل خطوة. جزاكم الله عنا خير الجزاء، وبارك في علمكم وعمركم.'
-        // };
-
         const economicsQuotes = [
             { text: '"ندرةُ المواردِ أمامَ تعددِ الحاجاتِ هي التي علّمتِ الإنسانَ فنَّ الاختيارِ الرشيد."', sub: 'أساس المشكلة الاقتصادية' },
             { text: '"تكلفةُ الفرصةِ البديلةِ هي قيمةُ أفضلِ بديلٍ ضحّينا به من أجلِ قرارنا."', sub: 'مبدأ الاختيار والتضحية' },
@@ -332,11 +283,11 @@
             { text: '"الحافزُ يوجّهُ السلوكِ؛ وفهمُ الحوافزِ مفتاحُ فهمِ القراراتِ الاقتصادية."', sub: 'من مبادئ الاقتصاد الكلي والجزئي' }
         ];
 
-        let certData = JSON.parse(JSON.stringify(defaultCertificate));
         let currentQuoteIndex = 0;
 
         function showToast(msg) {
             const toast = document.getElementById('toast-box');
+            if (!toast) return;
             toast.innerText = msg;
             toast.classList.remove('translate-y-24', 'opacity-0');
             setTimeout(() => {
@@ -368,23 +319,25 @@
             if (isCorrect) {
                 btn.classList.remove('bg-burgundy-800');
                 btn.classList.add('bg-champagne-500', 'text-burgundy-950', 'scale-105');
-                feedback.innerText = '✨ توازن مثالي! العرض والطلب هما سرّ التوازن.. جارٍ فتح الوثيقة';
+                if (feedback) feedback.innerText = '✨ توازن مثالي! العرض والطلب هما سرّ التوازن.. جارٍ فتح الوثيقة';
                 playRoyalChime();
                 setTimeout(() => {
                     openCertificateDirectly();
                 }, 900);
             } else {
                 btn.classList.add('border-red-500', 'text-red-300');
-                feedback.innerText = '📈 حاول مرة أخرى.. فكّر في قوتَي السوق اللتين تحددان الأسعار!';
+                if (feedback) feedback.innerText = '📈 حاول مرة أخرى.. فكّر في قوتَي السوق اللتين تحددان الأسعار!';
             }
         }
 
         function openCertificateDirectly() {
             const overlay = document.getElementById('riddle-overlay');
-            overlay.classList.add('opacity-0', 'pointer-events-none');
-            setTimeout(() => {
-                overlay.style.display = 'none';
-            }, 700);
+            if (overlay) {
+                overlay.classList.add('opacity-0', 'pointer-events-none');
+                setTimeout(() => {
+                    overlay.style.display = 'none';
+                }, 700);
+            }
 
             if (typeof confetti === 'function') {
                 confetti({
@@ -396,53 +349,6 @@
             }
         }
 
-        function loadFromLocal() {
-            const saved = localStorage.getItem('academic_cert_economics_v1');
-            if (saved) {
-                try {
-                    certData = { ...defaultCertificate, ...JSON.parse(saved) };
-                } catch (e) {
-                    certData = JSON.parse(JSON.stringify(defaultCertificate));
-                }
-            }
-            certData.doctor = FIXED_DOCTOR_NAME;
-            renderCertificate();
-        }
-
-        function saveToLocal() {
-            certData.doctor = FIXED_DOCTOR_NAME;
-            localStorage.setItem('academic_cert_economics_v1', JSON.stringify(certData));
-        }
-
-        function renderCertificate() {
-            document.getElementById('field-institute').innerText = certData.institute;
-            document.getElementById('field-department').innerText = certData.department;
-            document.getElementById('field-doctor').innerText = FIXED_DOCTOR_NAME;
-            document.getElementById('field-subject').innerText = certData.subject;
-            document.getElementById('field-body').innerText = certData.body;
-            document.getElementById('field-date').innerText = certData.date;
-            document.getElementById('field-sender').innerText = certData.sender;
-            document.getElementById('field-letter').innerText = certData.letter;
-            document.getElementById('field-serial').innerText = certData.serial;
-        }
-
-        function syncAllLiveFields() {
-            const keys = ['institute', 'department', 'subject', 'body', 'date', 'sender', 'letter'];
-            keys.forEach((key) => {
-                const el = document.getElementById(`field-${key}`);
-                if (el) certData[key] = el.innerText.trim();
-            });
-            certData.doctor = FIXED_DOCTOR_NAME;
-            document.getElementById('field-doctor').innerText = FIXED_DOCTOR_NAME;
-            saveToLocal();
-        }
-
-        function syncField(key, value) {
-            if (key === 'doctor') return;
-            certData[key] = value.trim();
-            saveToLocal();
-        }
-
         function nextEconQuote() {
             currentQuoteIndex = (currentQuoteIndex + 1) % economicsQuotes.length;
             const q = economicsQuotes[currentQuoteIndex];
@@ -450,68 +356,225 @@
             document.getElementById('econ-quote-sub').innerText = q.sub;
         }
 
+        // دالة حفظ الشهادة كصورة عالية الجودة تقرأ النصوص مباشرة من الصفحة
         async function downloadCertificateImage() {
-            syncAllLiveFields();
-
-            const certElement = document.getElementById('certificate-card');
-            if (!certElement || typeof html2canvas === 'undefined') {
-                showToast('جاري تجهيز أداة التصوير، حاول مرة أخرى...');
-                return;
-            }
-
-            showToast('⏳ جاري تجهيز الخطوط وحفظ الشهادة كصورة...');
-
-            if (document.fonts && document.fonts.ready) {
-                await document.fonts.ready;
-            }
-
-            document.body.classList.add('capturing-image');
+            showToast('⏳ جاري تجهيز وحفظ الشهادة بدقة عالية...');
 
             try {
-                const canvas = await html2canvas(certElement, {
-                    scale: 2,
-                    useCORS: true,
-                    allowTaint: true,
-                    backgroundColor: '#FFFEFA',
-                    logging: false,
-                    scrollX: 0,
-                    scrollY: -window.scrollY
+                if (document.fonts && document.fonts.ready) {
+                    await document.fonts.ready;
+                }
+
+                const getTxt = (id) => (document.getElementById(id)?.innerText || '').trim();
+                const institute = getTxt('field-institute');
+                const doctor = getTxt('field-doctor');
+                const subject = getTxt('field-subject');
+                const bodyText = getTxt('field-body');
+                const dateText = getTxt('field-date');
+                const senderLines = (document.getElementById('field-sender')?.innerText || '')
+                    .split('\n')
+                    .map(s => s.trim())
+                    .filter(Boolean);
+
+                const canvas = document.createElement('canvas');
+                const ctx = canvas.getContext('2d');
+                const W = 1600;
+                const H = 1130;
+                canvas.width = W;
+                canvas.height = H;
+
+                // خلفية الورق الملكي
+                const bgGrad = ctx.createLinearGradient(0, 0, W, H);
+                bgGrad.addColorStop(0, '#FFFEFA');
+                bgGrad.addColorStop(0.5, '#FCF7EC');
+                bgGrad.addColorStop(1, '#F7EEDB');
+                ctx.fillStyle = bgGrad;
+                ctx.fillRect(0, 0, W, H);
+
+                // الإطار المزدوج البرونزي والعنابي
+                ctx.strokeStyle = '#B89143';
+                ctx.lineWidth = 10;
+                ctx.strokeRect(36, 36, W - 72, H - 72);
+
+                ctx.strokeStyle = '#631830';
+                ctx.lineWidth = 4;
+                ctx.strokeRect(54, 54, W - 108, H - 108);
+
+                // زخارف الزوايا
+                const drawCorner = (x, y, dx, dy) => {
+                    ctx.fillStyle = '#B89143';
+                    ctx.fillRect(x, y, dx * 65, dy * 8);
+                    ctx.fillRect(x, y, dx * 8, dy * 65);
+                };
+                drawCorner(54, 54, 1, 1);
+                drawCorner(W - 54, 54, -1, 1);
+                drawCorner(54, H - 54, 1, -1);
+                drawCorner(W - 54, H - 54, -1, -1);
+
+                ctx.textAlign = 'center';
+                ctx.direction = 'rtl';
+
+                // ترويسة المعهد
+                ctx.fillStyle = '#2D0A15';
+                ctx.font = 'bold 34px Cairo, sans-serif';
+                ctx.fillText(institute, W / 2, 150);
+
+                // عنوان الشهادة
+                ctx.fillStyle = '#2D0A15';
+                ctx.font = 'bold 80px "Aref Ruqaa", Amiri, serif';
+                ctx.fillText('شهادة شكر وتقدير', W / 2, 275);
+
+                // خط فاصل
+                ctx.strokeStyle = '#D4B26A';
+                ctx.lineWidth = 3;
+                ctx.beginPath();
+                ctx.moveTo(W / 2 - 220, 315);
+                ctx.lineTo(W / 2 + 220, 315);
+                ctx.stroke();
+
+                // الإهداء واسم الدكتورة
+                ctx.fillStyle = '#334155';
+                ctx.font = '32px Amiri, serif';
+                ctx.fillText('يتشرف طلاب المعهد بتقديم أسمى آيات الشكر والعرفان إلى سيادة', W / 2, 390);
+
+                ctx.fillStyle = '#2D0A15';
+                ctx.font = 'bold 56px Amiri, serif';
+                ctx.fillText(doctor, W / 2, 475);
+
+                ctx.strokeStyle = '#B89143';
+                ctx.lineWidth = 2.5;
+                ctx.beginPath();
+                ctx.moveTo(W / 2 - 330, 500);
+                ctx.lineTo(W / 2 + 330, 500);
+                ctx.stroke();
+
+                ctx.fillStyle = '#631830';
+                ctx.font = 'bold 28px Cairo, sans-serif';
+                ctx.fillText(subject, W / 2, 550);
+
+                // نص الشهادة مع التفاف السطور تلقائياً
+                ctx.fillStyle = '#1E293B';
+                ctx.font = '31px Amiri, serif';
+                const words = bodyText.split(' ');
+                let line = '';
+                let y = 620;
+                const maxWidth = 1240;
+                const lineHeight = 48;
+
+                for (let n = 0; n < words.length; n++) {
+                    const testLine = line + words[n] + ' ';
+                    if (ctx.measureText(testLine).width > maxWidth && n > 0) {
+                        ctx.fillText(line.trim(), W / 2, y);
+                        line = words[n] + ' ';
+                        y += lineHeight;
+                    } else {
+                        line = testLine;
+                    }
+                }
+                ctx.fillText(line.trim(), W / 2, y);
+
+                // التذييل والختم
+                const footerY = 935;
+
+                // الختم في المنتصف
+                const sealGrad = ctx.createRadialGradient(W / 2 - 20, footerY - 20, 10, W / 2, footerY, 72);
+                sealGrad.addColorStop(0, '#FDF8EE');
+                sealGrad.addColorStop(0.55, '#D4B26A');
+                sealGrad.addColorStop(1, '#8F6E2B');
+
+                ctx.beginPath();
+                ctx.arc(W / 2, footerY, 72, 0, Math.PI * 2);
+                ctx.fillStyle = sealGrad;
+                ctx.fill();
+
+                ctx.beginPath();
+                ctx.arc(W / 2, footerY, 62, 0, Math.PI * 2);
+                ctx.strokeStyle = '#19050B';
+                ctx.lineWidth = 2;
+                ctx.setLineDash([5, 4]);
+                ctx.stroke();
+                ctx.setLineDash([]);
+
+                ctx.fillStyle = '#19050B';
+                ctx.font = 'bold 16px Cairo, sans-serif';
+                ctx.fillText('تقدير وامتنان', W / 2, footerY - 20);
+                ctx.font = 'bold 26px "Aref Ruqaa", serif';
+                ctx.fillText('رؤية واقتصاد', W / 2, footerY + 10);
+                ctx.font = 'bold 14px Cairo, sans-serif';
+                ctx.fillText('مبادئ الاقتصاد', W / 2, footerY + 34);
+
+                // اليمين: تاريخ الإصدار
+                ctx.fillStyle = '#64748B';
+                ctx.font = 'bold 18px Cairo, sans-serif';
+                ctx.fillText('تاريخ الإصدار', W - 290, footerY - 22);
+                ctx.fillStyle = '#2D0A15';
+                ctx.font = 'bold 26px Amiri, serif';
+                ctx.fillText(dateText, W - 290, footerY + 15);
+
+                // اليسار: التوقيع
+                ctx.fillStyle = '#64748B';
+                ctx.font = 'bold 18px Cairo, sans-serif';
+                ctx.fillText('مُقدَّمة بكل فخر واعتزاز من', 290, footerY - 30);
+                ctx.fillStyle = '#2D0A15';
+                ctx.font = 'bold 30px "Aref Ruqaa", serif';
+                senderLines.forEach((sLine, idx) => {
+                    ctx.fillText(sLine, 290, footerY + 8 + (idx * 38));
                 });
 
-                const link = document.createElement('a');
-                link.download = `شهادة-تقدير-مبادئ-الاقتصاد.png`;
-                link.href = canvas.toDataURL('image/png', 1.0);
-                link.click();
+                // تصدير الصورة
+                const dataUrl = canvas.toDataURL('image/png');
+                const fileName = 'شهادة-تقدير-د-مي-فتحي.png';
 
-                showToast('✅ تم حفظ صورة الشهادة بنجاح!');
+                const link = document.createElement('a');
+                link.download = fileName;
+                link.href = dataUrl;
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+
+                showImagePreviewModal(dataUrl, fileName);
+                showToast('✅ تم تجهيز صورة الشهادة بنجاح!');
             } catch (err) {
                 console.error(err);
-                showToast('حدث خطأ أثناء حفظ الصورة، حاول مرة أخرى.');
-            } finally {
-                document.body.classList.remove('capturing-image');
+                showToast('⚠️ حدث خطأ أثناء تجهيز الصورة، جاري فتح الطباعة...');
+                window.print();
             }
         }
 
-        window.addEventListener('DOMContentLoaded', () => {
-            loadFromLocal();
-        });
-
-        // كود قفل التعديل نهائياً وتحويل الموقع لنسخة للعرض والحفظ فقط
-document.addEventListener('DOMContentLoaded', () => {
-    // 1. إلغاء خاصية التعديل المباشر من كل العناصر
-    document.querySelectorAll('[contenteditable]').forEach(el => {
-        el.removeAttribute('contenteditable');
-    });
-
-    // 2. إخفاء أزرار التخصيص وإضافة شهادة جديدة ووضع العرض
-    document.querySelectorAll('.edit-only, #preview-mode-btn, #customizer-drawer').forEach(el => {
-        el.remove();
-    });
-
-    // 3. تفعيل وضع العرض النظيف
-    document.body.classList.add('presentation-mode');
-});
-
+        // نافذة معاينة الصورة لضمان الحفظ على الموبايل والمتصفحات المقيدة
+        function showImagePreviewModal(dataUrl, fileName) {
+            let modal = document.getElementById('image-preview-modal');
+            if (!modal) {
+                modal = document.createElement('div');
+                modal.id = 'image-preview-modal';
+                modal.style.cssText = 'position:fixed;inset:0;z-index:9999;background:rgba(25,5,11,0.92);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;padding:16px;';
+                modal.innerHTML = `
+                    <div style="background:#2D0A15;border:2px solid #D4B26A;border-radius:24px;max-width:750px;width:100%;padding:20px;text-align:center;color:#FFF;font-family:Cairo,sans-serif;">
+                        <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid rgba(212,178,106,0.3);padding-bottom:12px;margin-bottom:12px;">
+                            <h4 style="color:#F7ECD4;font-weight:bold;margin:0;">صورة الشهادة جاهزة للحفظ</h4>
+                            <button onclick="document.getElementById('image-preview-modal').remove()" style="background:none;border:none;color:#D4B26A;font-size:26px;cursor:pointer;line-height:1;">&times;</button>
+                        </div>
+                        <p style="font-size:13px;color:#F7ECD4;margin-bottom:12px;">إذا لم يبدأ التحميل تلقائياً، اضغط مطولاً على الصورة واختر <b>"حفظ الصورة"</b></p>
+                        <div style="max-height:58vh;overflow:auto;border-radius:12px;background:#FFF;padding:6px;margin-bottom:16px;">
+                            <img id="preview-cert-img" src="" alt="الشهادة" style="width:100%;height:auto;border-radius:8px;display:block;" />
+                        </div>
+                        <div style="display:flex;justify-content:center;gap:12px;">
+                            <a id="manual-download-link" href="" download="" style="padding:10px 24px;border-radius:12px;background:#D4B26A;color:#19050B;font-weight:bold;text-decoration:none;font-size:14px;">
+                                تحميل الصورة الآن ⬇
+                            </a>
+                            <button onclick="document.getElementById('image-preview-modal').remove()" style="padding:10px 20px;border-radius:12px;background:#451021;color:#FFF;border:1px solid #D4B26A;cursor:pointer;font-size:14px;">
+                                إغلاق
+                            </button>
+                        </div>
+                    </div>
+                `;
+                document.body.appendChild(modal);
+            }
+            document.getElementById('preview-cert-img').src = dataUrl;
+            const dlLink = document.getElementById('manual-download-link');
+            dlLink.href = dataUrl;
+            dlLink.download = fileName;
+        }
     </script>
 </body>
 </html>
